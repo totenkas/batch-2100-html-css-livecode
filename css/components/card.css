@@ -1,0 +1,54 @@
+.card-white {
+  background-color: white;
+  border: 1px solid lightgray;
+  width: 250px;
+  padding: 8px;
+}
+
+.card-white .btn {
+  opacity: 0;
+  transition: .3s;
+}
+
+.card-white:hover .btn {
+  opacity: 1;
+}
+
+.card-white-image {
+  background-size: cover;
+  width: 100%;
+  height: 150px;
+}
+
+.list-inline {
+  color: lightgray;
+  text-align: right;
+  padding-top: 8px;
+}
+
+.card-white .list-inline li {
+  margin-left: 8px;
+}
+
+.card-user {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.card-user a {
+  color: #4B94BD
+}
+
+.card-user a:hover {
+  color: black;
+}
+
+.card-user .avatar {
+  margin-right: 8px;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+}
